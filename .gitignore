@@ -1,0 +1,11 @@
+# Ignore all PDF and Excel files to prevent privacy leaks
+*.pdf
+*.xlsx
+*.csv
+*.jpg
+*.png
+
+# Python
+.venv/
+__pycache__/
+*.pyc
